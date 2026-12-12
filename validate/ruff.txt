@@ -956,7 +956,7 @@ help: Remove unused `noqa` directive
 170 |         """
     |
 
-PLR1704 Redefining argument with the local name `value`
+PLR1704 Redefining parameter with the local name `value`
    --> collection/plugins/action/params.py:187:18
     |
 185 |         items = value.items()
@@ -1003,7 +1003,7 @@ help: Remove unused `noqa` directive
 212 |         """
     |
 
-PLR1704 Redefining argument with the local name `value`
+PLR1704 Redefining parameter with the local name `value`
    --> collection/plugins/action/params.py:229:18
     |
 227 |         items = value.items()
@@ -1050,7 +1050,7 @@ help: Remove unused `noqa` directive
 254 |         """
     |
 
-PLR1704 Redefining argument with the local name `value`
+PLR1704 Redefining parameter with the local name `value`
    --> collection/plugins/action/params.py:271:18
     |
 269 |         items = value.items()
@@ -1097,7 +1097,7 @@ help: Remove unused `noqa` directive
 296 |         """
     |
 
-PLR1704 Redefining argument with the local name `value`
+PLR1704 Redefining parameter with the local name `value`
    --> collection/plugins/action/params.py:313:18
     |
 311 |         items = value.items()
@@ -1484,7 +1484,7 @@ help: Remove unused `noqa` directive
 118 |         """
     |
 
-PLR1704 Redefining argument with the local name `value`
+PLR1704 Redefining parameter with the local name `value`
    --> collection/plugins/action/storage.py:135:18
     |
 133 |         items = value.items()
